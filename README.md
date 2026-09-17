@@ -13,7 +13,7 @@
 [Ata](https://imahatred.atabook.org) . [Rentry](https://rentry.co/nailcollection)
 
 
-CURRENT INTERESTS: <br> ${\textsf{\color{#FF0000}P͟o͟s͟t͟a͟l͟}}$, Metalocalypse, Blood Meridian, Horror movies, Resident evil, *TF2*, Creepypasta + Slenderverse, Ultrakill, Creep + the creep tapes, Bonequest.
+CURRENT INTERESTS: <br> ${\textsf{\color{#FF0000}P͟o͟s͟t͟a͟l͟}}$, <br> ${\textsf{\color{#FF0000}Outlast/Outlast trials}}$, Metalocalypse, Blood Meridian, Horror movies, Resident evil, *TF2*, Creepypasta + Slenderverse, Ultrakill, Creep + the creep tapes, Bonequest.
 
 
 
