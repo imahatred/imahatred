@@ -10,7 +10,7 @@
 
 <br> ${\textsf{\color{#FF0000}Safe server.}}$
 
-[Ata](https://imahatred.atabook.org) . [Prns]([https://rentry.co/nailcollection](https://pronouns.cc/@GENOCULTSHIT))
+[Ata](https://imahatred.atabook.org) . [Prns]([https://rentry.co/nailcollection](https://pronouns.cc/@GENOCULTSHIT)
 
 
 CURRENT INTERESTS: <br> ${\textsf{\color{#FF0000}P͟o͟s͟t͟a͟l͟}}$, <br> ${\textsf{\color{#FF0000}Outlast/Outlast trials}}$, Metalocalypse, Blood Meridian, Horror movies, Resident evil, *TF2*, Creepypasta + Slenderverse, Ultrakill, Creep + the creep tapes, Bonequest.
